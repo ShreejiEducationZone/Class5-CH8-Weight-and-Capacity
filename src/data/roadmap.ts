@@ -1,0 +1,26 @@
+import { Topic } from '../types';
+
+export const roadmap: Topic[] = [
+  { id: 'page-1', title: "Check! Check! · Anu's House (g vs kg)" },
+  { id: 'page-2', title: 'Read the Dial Scales (a–f)' },
+  { id: 'page-3', title: 'Balance Match & kg ↔ g Double Line' },
+  { id: 'page-4', title: "Shrenu's Flour & Shamim vs Rehan" },
+  { id: 'page-5', title: 'kg ↔ g Express Conversions (a–f)' },
+  { id: 'page-6', title: "Harpreet's Picnic & Weight Compare" },
+  { id: 'page-7', title: 'Tiny Weights: Milligrams (mg)' },
+  { id: 'page-8', title: "Quintals, Tonnes, Whale & King's Grain" },
+  { id: 'page-9', title: "Tiny-to-Big Ladder & Rathna's Addition" },
+  { id: 'page-10', title: "Rathna's Extra Rice · 3 Subtraction Ways" },
+  { id: 'page-11', title: 'Weight Word Problems (Onions to Gurdwara)' },
+  { id: 'page-12', title: 'Multiply & Divide Weight (Sacks & Nuts)' },
+  { id: 'page-13', title: 'Grocery Store Cost Table Calculator' },
+  { id: 'page-14', title: "Double Lines & Nitesh's Scrap Cart" },
+  { id: 'page-15', title: 'Measuring Capacity: Tea, Bucket & Bottles' },
+  { id: 'page-16', title: 'Graduated Jars · Total Capacity' },
+  { id: 'page-17', title: "Khayal Chacha's Milk & L ↔ ml Line" },
+  { id: 'page-18', title: "Dev's Milk, Mary vs Daisy & Conversions" },
+  { id: 'page-19', title: "Kiran's Petrol Pump & Capacity Compare" },
+  { id: 'page-20', title: "Sam & Tina's Petrol: Add & Subtract" },
+  { id: 'page-21', title: 'Let Us Solve: Picnic, Milk & Juice Stall' },
+  { id: 'page-22', title: 'Oil Drums, Buttermilk & Chapter Finale' },
+];

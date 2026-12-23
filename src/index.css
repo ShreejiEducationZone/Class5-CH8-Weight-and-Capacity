@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@custom-variant sm {
+  @media (width >= 40rem) {
+    @slot;
+  }
+  .desktop-stage & {
+    @slot;
+  }
+}
+
+@custom-variant md {
+  @media (width >= 48rem) {
+    @slot;
+  }
+  .desktop-stage & {
+    @slot;
+  }
+}
+
+@custom-variant lg {
+  @media (width >= 64rem) {
+    @slot;
+  }
+  .desktop-stage & {
+    @slot;
+  }
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-outfit: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .bg-soft-aura {
+    background-color: #f5f6f8;
+    background-image:
+      radial-gradient(ellipse 86% 58% at 18% -8%, var(--aura-1, rgba(96, 165, 250, 0.42)) 0%, var(--aura-2, rgba(147, 197, 253, 0.24)) 42%, transparent 74%),
+      radial-gradient(ellipse 75% 48% at 74% -10%, var(--aura-2, rgba(147, 197, 253, 0.34)) 0%, var(--aura-3, rgba(219, 234, 254, 0.18)) 46%, transparent 76%),
+      linear-gradient(180deg, var(--aura-3, rgba(219, 234, 254, 0.48)) 0%, rgba(245, 246, 248, 0.92) 48%, #f5f6f8 72%);
+  }
+
+  .aura-sky {
+    --aura-1: rgba(96, 165, 250, 0.42);
+    --aura-2: rgba(147, 197, 253, 0.26);
+    --aura-3: rgba(219, 234, 254, 0.48);
+  }
+  .aura-rose {
+    --aura-1: rgba(244, 114, 182, 0.38);
+    --aura-2: rgba(249, 168, 212, 0.24);
+    --aura-3: rgba(252, 231, 243, 0.50);
+  }
+  .aura-mint {
+    --aura-1: rgba(52, 211, 153, 0.36);
+    --aura-2: rgba(110, 231, 183, 0.22);
+    --aura-3: rgba(209, 250, 229, 0.46);
+  }
+  .aura-lavender {
+    --aura-1: rgba(167, 139, 250, 0.38);
+    --aura-2: rgba(196, 181, 253, 0.24);
+    --aura-3: rgba(237, 233, 254, 0.48);
+  }
+  .aura-peach {
+    --aura-1: rgba(251, 146, 60, 0.36);
+    --aura-2: rgba(253, 186, 116, 0.22);
+    --aura-3: rgba(255, 237, 213, 0.48);
+  }
+  .aura-aqua {
+    --aura-1: rgba(34, 211, 238, 0.36);
+    --aura-2: rgba(103, 232, 249, 0.22);
+    --aura-3: rgba(207, 250, 254, 0.46);
+  }
+  .aura-coral {
+    --aura-1: rgba(251, 113, 133, 0.36);
+    --aura-2: rgba(253, 164, 175, 0.22);
+    --aura-3: rgba(255, 228, 230, 0.48);
+  }
+  .aura-indigo {
+    --aura-1: rgba(129, 140, 248, 0.40);
+    --aura-2: rgba(165, 180, 252, 0.24);
+    --aura-3: rgba(224, 231, 255, 0.48);
+  }
+  .aura-teal {
+    --aura-1: rgba(45, 212, 191, 0.36);
+    --aura-2: rgba(94, 234, 212, 0.22);
+    --aura-3: rgba(204, 251, 241, 0.46);
+  }
+  .aura-amber {
+    --aura-1: rgba(250, 204, 21, 0.32);
+    --aura-2: rgba(253, 224, 71, 0.20);
+    --aura-3: rgba(254, 249, 195, 0.46);
+  }
+
+  .bg-soft-grid {
+    background-size: 48px 48px;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.58) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.58) 1px, transparent 1px);
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.95) 0%,
+      rgba(0, 0, 0, 0.5) 40%,
+      transparent 74%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.95) 0%,
+      rgba(0, 0, 0, 0.5) 40%,
+      transparent 74%
+    );
+  }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
